@@ -10,8 +10,8 @@ import org.junit.jupiter.api.BeforeEach;
 
 public class TestBase {
 
-    public static final String REPOSITORY = "kkaidd/HW_10_Allure-Reports/issues";
-    public static final String TITLE = "Welcome to issues!";
+    public static final String REPOSITORY = "kkaidd/HW_10_Allure-Reports/";
+    public static final String TITLE = "Issues";
 
     @BeforeAll
     static void beforeAll() {

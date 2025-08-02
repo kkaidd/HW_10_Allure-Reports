@@ -31,7 +31,7 @@ public class WebSteps {
 
     @Step("Проверяем наличие заголовка под названием {title}")
     public void checkTitle(String title) {
-        $(".container-md").shouldHave(text(title));
+        $("[data-tab-item='i1issues-tab']").shouldHave(text(title));
 
     }
 }

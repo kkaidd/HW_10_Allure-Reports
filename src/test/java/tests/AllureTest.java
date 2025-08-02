@@ -4,6 +4,7 @@ import org.junit.jupiter.api.Test;
 import steps.WebSteps;
 
 import static com.codeborne.selenide.Condition.text;
+import static com.codeborne.selenide.Condition.visible;
 import static com.codeborne.selenide.Configuration.baseUrl;
 import static com.codeborne.selenide.Selenide.*;
 import static io.qameta.allure.Allure.step;
@@ -19,7 +20,7 @@ public class AllureTest extends TestBase {
         $("#query-builder-test").setValue("kkaidd/HW_10_Allure-Reports").pressEnter();
         $("a[href=\"/kkaidd/HW_10_Allure-Reports\"]").click();
         $("#issues-tab").click();
-        $(".container-md").shouldHave(text("Welcome to issues!"));
+        $("[data-tab-item='i1issues-tab']").shouldHave(text("Issues"));
     }
 
     @Test
@@ -38,8 +39,10 @@ public class AllureTest extends TestBase {
         step("Нажимаем на вкладку Issues", () -> {
             $("#issues-tab").click();
         });
-        step("Проверяем наличие заголовка под названием " + TITLE, () -> {
-            $(".container-md").shouldHave(text("Welcome to issues!"));
+        step("Проверяем вкладку Issues", () -> {
+            $("[data-tab-item='i1issues-tab']")
+                    .shouldBe(visible)
+                    .shouldHave(text("Issues"));
         });
 
     }
