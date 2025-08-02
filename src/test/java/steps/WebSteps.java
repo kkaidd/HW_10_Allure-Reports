@@ -21,7 +21,7 @@ public class WebSteps {
 
     @Step("Нажимаем на ссылку найденного репозитория")
     public void clickRepoLink() {
-        $("a[href=\"/NataliaIakovleva-QA/Allure_Reports\"]").click();
+        $("a[href=\"/kkaidd/HW_10_Allure-Reports\"]").click();
     }
 
     @Step("Нажимаем на вкладку Issues")
